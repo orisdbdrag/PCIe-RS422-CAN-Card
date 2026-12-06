@@ -1,0 +1,46 @@
+# ================= KiCad =================
+*-backups/
+_restore_backup*/
+.history/
+*fp-info-cache
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+_autosave-*
+report.txt
+fp-lib-table
+
+# ================= Keil uVision =================
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.map
+*.dep
+*.lst
+*.iex
+*.build_log.htm
+*.bin
+*.hex
+*.bin
+*.hex
+!UART_CAN_BRIDGE.bin
+!UART_CAN_BRIDGE.hex
+
+
+*.uvguix.*
+*.bak
+*.scvd
+JLinkLog.txt
+
+# ================= OS =================
+.DS_Store
+Thumbs.db
